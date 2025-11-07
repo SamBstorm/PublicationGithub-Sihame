@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr-be">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <script src="https://kit.fontawesome.com/4623a5a414.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/colors.css">
+    <link rel="stylesheet" href="../styles/sizes.css">
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+
+<body>
+    <aside id="left">
+        <div class="center-text">
+            <h1>Bienvenue !</h1>
+            <p>Nous sommes ravis de faire votre connaissance.<br>Veuillez créer votre compte.</p>
+            <a class="btn" href="../pages/login.html">Se connecter</a>
+        </div>
+    </aside>
+    <main id="right">
+        <div class="center-text">
+            <h1>Créer votre compte</h1>
+            <div class="media">
+                <a href="">
+                    <div class="circle">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="circle">
+                        <i class="fa-brands fa-google"></i>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="circle">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                </a>
+            </div>
+            <p>Ou remplissez notre formulaire :</p>
+            <form method="get" action="../actions/traitement-login.html">
+                <!-- div*2>label+input -->
+                <div>
+                    <label for="fname">Prénom</label>
+                    <input type="text" id="fname" name="fname" required>
+                </div>
+                <div>
+                    <label for="lname">Nom</label>
+                    <input type="text" id="lname" name="lname" required>
+                </div>
+                <fieldset>
+                    <legend>Titre</legend>
+                    <div>
+                        <input id="titre-Mr" type="radio" value="Mr" name="titre">
+                        <label for="titre-Mr">Monsieur</label>
+                    </div>
+                    <div>
+                        <input id="titre-Mme" type="radio" value="Mme" name="titre">
+                        <label for="titre-Mme">Madame</label>
+                    </div>
+                </fieldset>
+                <div>
+                    <label for="email">Email</label><br>
+                    <input id="email" type="email" name="email" list="email-list" placeholder="exemple@form.be" autocomplete="email"
+                        required>
+                    <p class="error-input">L'adresse est invalide</p>
+                </div>
+                <div>
+                    <label for="password">Mot de passe</label><br>
+                    <input id="password" type="password" name="pwd" placeholder="gTh8§75&"
+                        autocomplete="current-password"
+                        pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%&\*_+\-=?]).{8,}" required>
+                    <p class="error-input">Au moins 8 caractères, dont 1 majuscule, 1 chiffre et 1 caractère spécial</p>
+                </div>
+                
+                <datalist id="email-list">
+                    <option value="@gmail.com"></option>
+                    <option value="@hotmail.com"></option>
+                    <option value="@outlook.com"></option>
+                </datalist>
+                <input type="hidden" name="validation" value="1234">
+                <div class="checkbox-block">
+                    <input type="checkbox" name="consent" id="consent" required>
+                    <label for="consent">Je déclare avoir lu, compris et consentis aux déclaration des droits d'utilisateurs...</label>
+                </div>
+                <div class="checkbox-block">
+                    <input type="checkbox" name="newsletter" id="newsletter" checked>
+                    <label for="newsletter">Je déclare vouloir obtenir la newsletter.</label>
+                </div>
+                <button class="btn">Se connecter</button>
+            </form>
+            <a class="mobile" href="../pages/register.html">Pas de compte ?</a>
+        </div>
+    </main>
+</body>
+
+</html>

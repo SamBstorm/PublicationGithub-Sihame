@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr-be">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://kit.fontawesome.com/4623a5a414.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/colors.css">
+    <link rel="stylesheet" href="../styles/sizes.css">
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+    <aside id="left">
+        <div class="center-text">
+            <h1>Vous revoilà !</h1>
+            <p>C'est chouette de vous revoir. Je vous en prie, connectez-vous.</p>
+            <a class="btn" href="../pages/register.html">Créer un compte</a>
+        </div>
+    </aside>
+    <main id="right">
+        <div class="center-text">
+            <h1>Vous connecter</h1>
+            <div class="media">
+                <a href="">
+                    <div class="circle">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="circle">
+                        <i class="fa-brands fa-google"></i>
+                    </div>
+                </a>
+                <a href="">
+                    <div class="circle">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </div>
+                </a>
+            </div>
+            <p>Ou connectez-vous via votre compte :</p>
+            <!-- 
+            method : 3 valeurs GET, POST ou DIALOG
+                    GET et POST sont pour l'envois et le traitement de données
+                    DIALOG seulement pour la gestion des modals
+                    Si GET alors les données passe par l'URL
+                    Si POST les données sont masquées
+            action : donne la direction du traitement
+                    fournis l'adresse de la page qui traite les données 
+                    une fois validées 
+                    -->
+            <form method="get" action="../actions/traitement-login.html">
+                <div>
+                    <label for="email">Email</label><br>
+                    <input id="email" type="email" name="email" placeholder="exemple@form.be" autocomplete="email" required>
+                    <p class="error-input">L'adresse est invalide</p>
+                </div>
+                <div>
+                    <label for="password">Mot de passe</label><br>
+                    <input id="password" type="password" name="pwd" placeholder="gTh8§75&" autocomplete="current-password" pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*[0-9])(?=.*[!@#$%&\*_+\-=?]).{8,}" required>
+                    <p class="error-input">Au moins 8 caractères, dont 1 majuscule, 1 chiffre et 1 caractère spécial</p>
+                </div>
+                <input type="hidden" name="validation" value="1234">           
+                <button class="btn">Se connecter</button>
+            </form>
+            <a class="mobile" href="../pages/register.html">Pas de compte ?</a>
+        </div>
+    </main>
+</body>
+</html>
